@@ -1,0 +1,501 @@
+/* general */
+p,
+dl,
+nav,
+.contact {
+    font-family: "Courier Prime", monospace;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Special Elite", system-ui;
+}
+
+body {
+    background-image: url(../img/background.jpg);
+    background-size: contain;
+    background-position: center;
+    color: gainsboro;
+    font-size: 1rem;
+    cursor: crosshair;
+}
+body a:hover {
+    cursor: cell;
+}
+
+.col-md-8 {
+    background-color: rgba(75, 0, 130, 0.1);
+    padding: 2rem;
+}
+
+/* header and banner */
+.logo h1 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo h1 a {
+    color: gainsboro;
+    text-decoration: none;
+}
+
+nav ul {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    padding: .5rem 1rem;
+    border: .125rem solid black;
+    border-radius: 1rem;
+}
+
+@media (max-width: 992px) {
+    nav ul {
+        font-size: small;
+    }
+}
+
+nav a {
+    text-decoration: none;
+    list-style: none;
+    color: grey;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+.banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.banner img {
+    width: 65.625rem;
+    height: auto;
+}
+
+/* profile */
+.profile-section img {
+    width: 12.5rem;
+    height: auto;
+}
+
+.profile-section .pfp-and-name {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    padding-left: 1rem;
+    padding-top: 1rem;
+    background-image: url(../img/dark-purple-background.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: .5rem;
+}
+
+@media (max-width: 992px) {
+    .profile-section .pfp-and-name {
+        padding-right: 2rem;
+    }
+}
+
+
+.status-box h4 {
+    margin-top: 2rem;
+    padding: .125rem;
+    border-radius: .5rem;
+    margin-bottom: .1rem;
+    background-image: url(../img/dark-purple-background.jpg);
+    padding-left: 1rem;
+    padding-top: .3rem;
+}
+
+.status-box p {
+    color: black;
+    padding-left: 4rem;
+}
+
+.status-box {
+    background-color: white;
+    border-radius: .6rem;
+}
+
+.status-content {
+    display: flex;
+    align-items: center;
+    gap: .2rem;
+}
+
+.status-content img {
+    width: 5rem;
+    height: auto;
+}
+
+.status-content p {
+    margin: 0;
+}
+
+@media (max-width: 992px) {
+    .status-content p {
+        margin-left: -4.5rem;
+    }
+}
+
+/* fave songs */
+.fave-albums img {
+    height: 7.5rem;
+    width: 7.5rem;
+    transition: 0.3s ease;
+}
+
+.fave-albums .heading {
+    margin-top: 2rem;
+    background-image: url(../img/dark-purple-background.jpg);
+    padding-left: 1rem;
+    padding-top: .3rem;
+    border-radius: .5rem;
+}
+
+.fave-albums {
+    background-color: white;
+    border-radius: .6rem;
+}
+
+.album h6 {
+    color: black;
+    margin-top: .25rem;
+}
+
+.album img:hover {
+    box-shadow: 0.25rem 0.25rem .75rem rgba(0, 0, 0, 0.3);
+}
+
+.album-container {
+    display: flex;
+    gap: 1rem;
+    flex-direction: row;
+    padding-left: 1.25rem;
+}
+
+@media (max-width: 992px) {
+    .album-container {
+        flex-direction: column;
+    }
+}
+
+/* contact */
+.contact {
+    margin-top: 2rem;
+    background-color: white;
+    border-radius: .6rem;
+    padding-bottom: .5rem;
+}
+
+.contact .heading {
+    background-image: url(../img/dark-purple-background.jpg);
+    padding-left: 1rem;
+    padding-top: .3rem;
+    border-radius: .5rem;
+}
+
+.contact a {
+    color: black;
+    text-decoration: none;
+    padding-left: 1rem;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* on smaller screens, stack vertically */
+@media (max-width: 992px) {
+    .contact .row {
+        flex-direction: column;
+    }
+
+    .contact .col {
+        width: 100%;
+    }
+}
+
+/* about me */
+.about-content {
+    background-image: url(../img/torn-paper.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 5rem;
+    color: black;
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.about-content p {
+    flex: 1;
+}
+
+.about-content img {
+    width: 12.5rem;
+    float: right;
+    height: auto;
+    border-radius: .25rem;
+    clip-path: polygon(2% 0%, 98% 3%, 95% 8%, 100% 15%,
+            98% 95%, 95% 100%, 5% 98%, 0% 90%,
+            3% 10%);
+    /* i looked into this myself when i wanted the edges to resemble a torn/badly cut image, almost like it was glued onto the torn paper */
+    filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.5));
+    flex-shrink: 0;
+}
+
+@media (max-width: 992px) {
+    .about-content {
+        display: block;
+        background-image: none;
+        background-color: white;
+        padding: 2rem;
+    }
+
+    .about-content img {
+        float: none;
+        display: block;
+        margin: 1rem auto;
+    }
+
+    .about-me .heading h3 {
+        background-color: black;
+        padding-left: 1rem;
+        padding-top: 1rem;
+    }
+}
+
+/* blog */
+.blog .heading {
+    margin-top: 5rem;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.blog .heading a {
+    text-decoration: none;
+    color: gainsboro;
+    font-family: "Special Elite", system-ui;
+}
+
+.blog .heading a:hover {
+    text-decoration: underline;
+}
+
+.blog article {
+    margin-bottom: 1rem;
+}
+
+.blog ul {
+    width: 80%;
+    margin-top: 3rem;
+    padding: .5rem;
+    border: .125rem solid black;
+    font-family: "Courier Prime", monospace;
+}
+
+.reply-1 {
+    padding-left: 1.5rem;
+}
+
+.reply-2 {
+    padding-left: 3rem;
+}
+
+.reply-3 {
+    padding-left: 4.5rem;
+}
+
+.blog h5 {
+    padding-left: 2.5rem;
+    margin-bottom: .5rem;
+}
+
+.blog-1 {
+    padding-left: 5rem;
+}
+
+.blog-1 a {
+    color: black;
+    text-decoration: none;
+    padding-left: 12.5rem;
+}
+
+.blog a:hover {
+    text-decoration: underline;
+}
+
+.blog-2 {
+    display: flex;
+    gap: 3rem;
+}
+
+.blog-1,
+.blog-2 {
+    background-image: url(../img/torn-paper.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: black;
+    padding: 5rem;
+}
+
+.blog img {
+    width: 12.5rem;
+    height: auto;
+    border-radius: .25rem;
+    clip-path: polygon(0% 5%, 5% 2%, 15% 0%, 85% 1%, 95% 0%,
+            100% 8%, 98% 20%, 100% 90%, 95% 98%,
+            88% 100%, 12% 98%, 5% 100%, 2% 95%, 0% 85%);
+    filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.5));
+}
+
+@media (max-width: 992px) {
+
+    .blog-1,
+    .blog-2 {
+        display: block;
+        background-image: none;
+        background-color: white;
+        padding: 2rem;
+    }
+
+    .blog-2 img {
+        float: none;
+        display: block;
+        margin: 1rem auto;
+    }
+
+    .blog h5 {
+        background-color: black;
+        padding-left: 1rem;
+        padding-top: 1rem;
+    }
+
+    .blog li a {
+        padding-left: 0;
+    }
+
+    .blog li {
+        font-size: small;
+    }
+}
+
+/* friends */
+.friends-section .heading {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5rem;
+}
+
+.friends-section .heading a {
+    text-decoration: none;
+    color: gainsboro;
+    font-family: "Special Elite", system-ui;
+}
+
+.friends-section .heading a:hover {
+    text-decoration: underline;
+}
+
+.friends {
+    background-image: url(../img/torn-paper-2.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 8rem;
+}
+
+.friends-section img {
+    width: 8rem;
+    height: auto;
+    border: .4rem solid rgba(0, 0, 0, 0.4);
+    transition: border 0.3s ease;
+}
+
+.friends-section img:hover {
+    border: .4rem solid rgba(0, 0, 0, 0.7);
+}
+
+.friends-section a {
+    color: black;
+    text-decoration: none;
+}
+
+.friends-section a:hover {
+    text-decoration: underline;
+}
+
+
+.friend-1 img {
+    clip-path: polygon(2% 0%, 98% 3%, 95% 8%, 100% 15%, 98% 95%, 95% 100%, 5% 98%, 0% 90%, 3% 10%);
+}
+
+.friend-2 img {
+    clip-path: polygon(0% 5%, 5% 2%, 15% 0%, 85% 1%, 95% 0%, 100% 8%, 98% 20%, 100% 90%, 95% 98%, 88% 100%, 12% 98%, 5% 100%, 2% 95%, 0% 85%);
+}
+
+.friend-3 img {
+    clip-path: polygon(3% 2%, 10% 0%, 90% 2%, 97% 0%, 100% 10%, 98% 85%, 100% 95%, 92% 100%, 8% 98%, 2% 100%, 0% 88%, 2% 12%);
+}
+
+.friend-4 img {
+    clip-path: polygon(0% 8%, 5% 3%, 12% 0%, 88% 1%, 95% 3%, 100% 12%, 97% 90%, 100% 97%, 90% 100%, 10% 99%, 3% 100%, 0% 92%);
+}
+
+.friend-5 img {
+    clip-path: polygon(1% 5%, 8% 1%, 15% 2%, 85% 0%, 92% 3%, 100% 10%, 98% 88%, 100% 96%, 88% 99%, 15% 100%, 5% 98%, 0% 87%);
+}
+
+.friend-6 img {
+    clip-path: polygon(0% 3%, 7% 0%, 20% 1%, 80% 2%, 93% 0%, 100% 7%, 98% 25%, 100% 85%, 95% 100%, 10% 98%, 3% 100%, 0% 90%);
+}
+
+.friend-7 img {
+    clip-path: polygon(2% 3%, 12% 0%, 25% 2%, 75% 0%, 90% 2%, 100% 8%, 98% 92%, 100% 98%, 85% 100%, 20% 99%, 8% 100%, 0% 85%);
+}
+
+.friend-8 img {
+    clip-path: polygon(0% 10%, 6% 2%, 18% 0%, 82% 1%, 94% 0%, 100% 12%, 98% 30%, 100% 88%, 92% 100%, 12% 98%, 4% 100%, 0% 80%);
+}
+
+@media (max-width: 992px) {
+    .friends-section .heading {
+        background-color: black;
+        padding-left: 1rem;
+        padding-top: 1rem;
+        padding-right: 1rem;
+    }
+
+    .friends {
+        padding: 3rem;
+        background-image: none;
+        background-color: white;
+    }
+
+    .friends-section .col-md-3 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 576px) {
+    .friends-section .col-md-3 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
